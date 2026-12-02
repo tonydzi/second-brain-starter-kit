@@ -9,6 +9,12 @@ change ships as a release and the journal is written in the same commit as the r
 GitHub handle, in the entry of the release that ships it. An idea taken from a closed PR is credited
 the same way and carries a `Co-authored-by` trailer for its author. Rules: [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Unreleased
+
+- **`/tt` gets a build loop for new code.** New Step 4.7: fan out the plan to other vendor families before
+  building, no feature without a test written by another model and proven red on a mutant, docs inside the
+  code body, and a panel rule where a proven `NOT_OK` always blocks.
+
 ## v0.11.3 - 2026-11-14
 
 - **One page for every memory layer, and a prompt you can hand to your agent.** The memory docs now
