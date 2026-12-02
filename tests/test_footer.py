@@ -14,6 +14,7 @@ from __future__ import annotations
 import re
 import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -35,6 +36,31 @@ class FooterTest(unittest.TestCase):
         block = footer_block()
         hit = NUMBER_NEAR_SKILL.search(block)
         self.assertIsNone(hit, f"footer carries a skill count that will go stale: {hit.group(0) if hit else ''!r}")
+
+    def test_check_accepts_current_crlf_footer(self):
+        script = ROOT / "engines" / "insert_footer.py"
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            runner = root / "engines" / script.name
+            runner.parent.mkdir()
+            runner.write_bytes(script.read_bytes())
+            template = root / "docs" / TEMPLATE.name
+            template.parent.mkdir()
+            template.write_bytes(TEMPLATE.read_bytes())
+            skill = root / "skills" / "sample" / "SKILL.md"
+            skill.parent.mkdir(parents=True)
+            current = ("# Sample\n\n" + footer_block().strip("\n") + "\n").replace(
+                "\n", "\r\n"
+            ).encode("utf-8")
+            skill.write_bytes(current)
+            command = [sys.executable, str(runner), "--check"]
+            result = subprocess.run(command, capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            self.assertEqual(skill.read_bytes(), current)
+
+            skill.write_bytes(current + b"stale")
+            result = subprocess.run(command, capture_output=True, text=True)
+            self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
 
     def test_footers_current(self):
         r = subprocess.run([sys.executable, str(ROOT / "engines" / "insert_footer.py"), "--check"],
