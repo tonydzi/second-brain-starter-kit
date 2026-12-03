@@ -5,7 +5,7 @@ description: >-
   path at a fork, T3 finish plus a QA breaker that tries to break the result. One structured
   move per exchange (PROPOSE, COUNTER, VERIFY, ACCEPT, BLOCK) with memory across turns, and
   every exchange mirrored into a human-visible channel. Supports a multi-vendor panel instead of
-  a single reviewer. Triggers: "/secondop", "get a second opinion", "run the review panel".
+  a single reviewer. Triggers: "/secondop", "get a second opinion", "run the review panel", "pide una segunda opinión", "revisa este plan".
 license: MIT
 ---
 
