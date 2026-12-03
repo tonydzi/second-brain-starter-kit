@@ -49,7 +49,7 @@ def main():
         path = os.path.join(SKILLS, name, 'SKILL.md')
         if not os.path.isfile(path):
             continue
-        body = io.open(path, encoding='utf-8', newline='').read()
+        body = io.open(path, encoding='utf-8').read()
         cuts = [body.find(m) for m in (MARKER,) + LEGACY_MARKERS]
         cuts = [c for c in cuts if c != -1]
         stripped = body[:min(cuts)] if cuts else body
