@@ -6,7 +6,7 @@ description: >-
   artifact as keep, one-off or promote-to-permanent, route the durable ones to memory, canon or
   a new skill, save the retro as a vault note, and hand back an enriched /compact block so
   working memory shrinks without losing the thread. Triggers: "/retro", "/rr", "wrap up the
-  session".
+  session", "cerremos la sesión", "haz la retrospectiva".
 license: MIT
 ---
 

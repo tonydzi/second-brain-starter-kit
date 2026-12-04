@@ -18,6 +18,8 @@ the same way and carries a `Co-authored-by` trailer for its author. Rules: [CONT
   building, no feature without a test written by another model and proven red on a mutant, docs inside the
   code body, and a panel rule where a proven `NOT_OK` always blocks.
 
+- **Spanish trigger phrases for the five starter skills.** The starter skills secondop, tt, retro, handoff and precedent can now be triggered by talking naturally in Spanish. Thanks to @gardemia-desing (#54).
+
 ## v0.11.3 - 2026-11-14
 
 - **One page for every memory layer, and a prompt you can hand to your agent.** The memory docs now
