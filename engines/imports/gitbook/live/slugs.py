@@ -75,7 +75,7 @@ titles = [
 "6.4. 2025 - Official AI Launchpad & Full Ecosystem Growth",
 "6.5. 2026 - Scaling, Adoption & Enterprise AI Deployment","6.6. Roadmap (Q-based)",
 "6.7. Go-to-Market strategy AAA CRM",
-"7. The Team, The DAO, The Roles","7.1. Сustodians \ Treasury Co-Signers","7.2. Co-founder",
+"7. The Team, The DAO, The Roles","7.1. Сustodians \\ Treasury Co-Signers","7.2. Co-founder",
 "7.3. Advisor for the Laboratory","7.4. Mentor for Projects","7.5. Judge at DemoDays",
 "7.6. Syndicate Member","7.7. Guidelines for Candidates Applying to Be a Member at Palo Alto Lab",
 "7.8. Team",

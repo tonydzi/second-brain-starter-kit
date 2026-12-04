@@ -208,7 +208,7 @@ if junk_lines:
     jf.write_text(
         "---\ntitle: \"Apple Notes — мусорные обрывки (коллектор)\"\ntype: apple-note\ncategory: junk-ledger\n"
         f"source: apple-notes\norigin: anton\nauthored_by: human\ndate_added: {TODAY}\ntags: [apple-notes]\n---\n\n"
-        "# Мусорные обрывки из Apple Notes\n\nОбрывки без самостоятельной ценности — собраны в один файл, чтобы не плодить шум. Полные оригиналы: `%VAULT_ROOT%\_originals\\apple-notes\\`.\n\n"
+        "# Мусорные обрывки из Apple Notes\n\nОбрывки без самостоятельной ценности — собраны в один файл, чтобы не плодить шум. Полные оригиналы: `%VAULT_ROOT%\\_originals\\apple-notes\\`.\n\n"
         + "\n".join(junk_lines) + "\n", encoding="utf-8")
 
 # ---------- attachments ----------
@@ -247,7 +247,7 @@ moc = ["---", 'title: "Apple Notes — MOC"', "type: moc", "source: apple-notes"
        f"date_added: {TODAY}", "tags: [moc, apple-notes]", "---", "",
        "# Apple Notes (iCloud, 2012–2026) — карта импорта", "",
        f"Экспорт с Mac **2026-06-11**, импортирован **{TODAY}**. Всего в экспорте 649 заметок; импортировано **{len(created_files)}** + 1 коллектор обрывков; {len(quarantined)} в карантине (секреты, НЕ в волте), {len(skipped_dups)} точных дублей пропущено.",
-       "Оригинал (верный байт-в-байт): `%VAULT_ROOT%\_originals\\apple-notes\\2026-06-12__Apple Notes Export 2026-06-11\\`.", ""]
+       "Оригинал (верный байт-в-байт): `%VAULT_ROOT%\\_originals\\apple-notes\\2026-06-12__Apple Notes Export 2026-06-11\\`.", ""]
 moc.append("## По категориям\n")
 CAT_RU = {"thought": "Мысли и рефлексия", "idea": "Бизнес-идеи и схемы", "diary": "Дневниковое",
           "operational": "Операционное (задачи, списки, логистика)", "reference-external": "Внешние материалы (сохранённое чужое)",

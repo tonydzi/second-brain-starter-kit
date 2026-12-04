@@ -11,6 +11,7 @@ the same way and carries a `Co-authored-by` trailer for its author. Rules: [CONT
 
 ## Unreleased
 
+- **No more invalid escape warnings in three import engines**, with a test that compiles the sources to keep it that way. Thanks to @iyazici00 (#55), who fixed #50.
 - **Footer check no longer fails on CRLF checkouts.** On Windows with `core.autocrlf=true`, `engines/insert_footer.py --check` reported every skill as stale (248 of 248) on a fresh clone. Thanks to [@AyushPaul26](https://github.com/AyushPaul26): the check now reads files with universal newlines, and a regression test covers a current CRLF footer (#52, closes #49).
 
 - **`/tt` gets a build loop for new code.** New Step 4.7: fan out the plan to other vendor families before
