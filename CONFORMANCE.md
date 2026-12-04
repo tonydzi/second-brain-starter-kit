@@ -49,21 +49,22 @@ python scripts/conformance_report.py --write
 
 <!-- conformance:start -->
 
-Skills on the shelf: **235**. Cannot judge **5 of 49** cells (every unknown is an exam cell: the static checks always run).
+Skills on the shelf: **248**. Cannot judge **5 of 49** cells (every unknown is an exam cell: the static checks always run).
 
 | Platform | Manifest | Frontmatter name+description | Description one line, ≤400 | Name = folder | Paths resolve | OS branch | Exam (latest run) | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| Claude Code | ok | 235/235 | 222/235 | 235/235 | 226/235 | 13/43 | cannot judge: no exam rail | ❌ |
-| Codex CLI | ok | 235/235 | 222/235 | 235/235 strict | 226/235 | 13/43 | 12/12 routed right (11 skills, run 20261019-204026) | ❌ |
-| Cursor | ok | 235/235 | 222/235 | 235/235 strict | 226/235 | 13/43 | cannot judge: no exam rail | ❌ |
-| Gemini CLI | ok | 235/235 | 222/235 | 235/235 strict | 226/235 | 13/43 | cannot judge: `gemini` blind 12/12 | ❌ |
-| Antigravity | ok | 235/235 | 222/235 | 235/235 strict | 226/235 | 13/43 | cannot judge: no exam rail | ❌ |
-| OpenCode | ok | 235/235 | 222/235 | 235/235 strict | 226/235 | 13/43 | cannot judge: no exam rail | ❌ |
-| Grok | ok | 235/235 | 222/235 | 235/235 strict | 226/235 | 13/43 | 12/12 routed right (11 skills, run 20261019-204026) | ❌ |
+| Claude Code | **1 problem(s)** | 248/248 | 228/248 | 248/248 | 239/248 | 13/43 | cannot judge: no exam rail | ❌ |
+| Codex CLI | **1 problem(s)** | 248/248 | 228/248 | 248/248 strict | 239/248 | 13/43 | 12/12 routed right (11 skills, run 20261019-204026) | ❌ |
+| Cursor | **1 problem(s)** | 248/248 | 228/248 | 248/248 strict | 239/248 | 13/43 | cannot judge: no exam rail | ❌ |
+| Gemini CLI | **1 problem(s)** | 248/248 | 228/248 | 248/248 strict | 239/248 | 13/43 | cannot judge: `gemini` blind 12/12 | ❌ |
+| Antigravity | **1 problem(s)** | 248/248 | 228/248 | 248/248 strict | 239/248 | 13/43 | cannot judge: no exam rail | ❌ |
+| OpenCode | **1 problem(s)** | 248/248 | 228/248 | 248/248 strict | 239/248 | 13/43 | cannot judge: no exam rail | ❌ |
+| Grok | **1 problem(s)** | 248/248 | 228/248 | 248/248 strict | 239/248 | 13/43 | 12/12 routed right (11 skills, run 20261019-204026) | ❌ |
 
 ### What fails
 
-- description not one line or over 400 chars: ask-debt (413 chars), brain-onboard (404 chars), claude-repair (412 chars), display-mode (493 chars), fa (464 chars), peer-onboard (410 chars), retro (467 chars), secondop (460 chars), session-groups (708 chars), sostav-dm (464 chars), sostav-reply (409 chars), spawn-bridge (402 chars), tt (467 chars)
+- Shelf (skills/ and INDEX.md): INDEX.md misses 7: evaluate-external-tool, find-precedent, humanize-robot-text, map-hypothesis-arguments, merge-duplicate-notes, prove-build-works, second-opinion
+- description not one line or over 400 chars: ask-debt (413 chars), brain-onboard (404 chars), claude-repair (412 chars), display-mode (493 chars), fa (464 chars), find-precedent (459 chars), fix-windows-keyboard (424 chars), handoff (422 chars), humanize-robot-text (437 chars), map-hypothesis-arguments (468 chars), peer-onboard (410 chars), prove-build-works (434 chars), retro (513 chars), secondop (516 chars), session-groups (708 chars), sostav-dm (464 chars), sostav-reply (409 chars), spawn-bridge (402 chars), tt (522 chars), volunteer-at-conferences (405 chars)
 - `borrowed-audience` paths that do not resolve: `docs/leash-8.md`
 - `firefox` paths that do not resolve: `scripts/_test_browser_usage_log.py`, `scripts/firefox_selenium.py`
 - `llm-pact` paths that do not resolve: `docs/agent-protocol.md`
