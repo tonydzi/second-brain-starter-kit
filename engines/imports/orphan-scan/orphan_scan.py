@@ -11,7 +11,7 @@
 # until you point it at your own accounts.
 # Passport (what it does / what breaks / how to fix): see engines/README.md.
 # ---------------------------------------------------------------------------
-"""
+r"""
 Vault-wide orphan scanner.
 
 Per [[no-orphan-notes-rule]]: every live-vault .md must have >=1 incoming wikilink
