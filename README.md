@@ -342,7 +342,7 @@ Using Gemini CLI instead of Claude? → [docs/INSTALL-GEMINI.md](docs/INSTALL-GE
 
 ## Roadmap
 
-**Now: [v0.11.3](https://github.com/tonydzi/second-brain-starter-kit/releases/tag/v0.11.3).**
+**Now: [v0.15.1](https://github.com/tonydzi/second-brain-starter-kit/releases/tag/v0.15.1).**
 248 skills, 252 engine scripts under `engines/`, note templates, a CRM engine with warmth
 scoring and safe outbound, `SEED.md` + `BOOTSTRAP-CLAUDE.md` for the first session, and
 `HANDOVER.md` for people who already run their own agent fleet.
