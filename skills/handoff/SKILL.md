@@ -5,7 +5,7 @@ description: >-
   work without this session's context: decisions and why, what is done and tested, exact paths
   and values, open blockers, boundaries, and an explicit continue-from-here step. Lands in a
   synced folder with a short seed prompt. Triggers: "/handoff", "prepare a handoff", "hand this
-  off", "prepara un traspaso", "pásalo a otra sesión".
+  off", "prepara un traspaso".
 license: MIT
 ---
 

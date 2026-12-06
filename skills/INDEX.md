@@ -1,4 +1,4 @@
-# Skill map: all 234 skills
+# Skill map: all 248 skills
 
 One skill = one `/name` command for Claude Code. This is the full set the lab runs every
 day; personal data in the examples is replaced with plausible fictional stand-ins
@@ -192,6 +192,18 @@ day; personal data in the examples is replaced with plausible fictional stand-in
 | [`/tab-sweep`](tab-sweep/SKILL.md) | Clean up browser tabs and windows that agents or people left open: close finished tabs, find tabs idle over 48 hours, keep anything in use, verify each close. |
 | [`/fix-windows-keyboard`](fix-windows-keyboard/SKILL.md) | Diagnose and reversibly fix a Windows keyboard where Shift, Caps Lock, Alt+Shift or layout switching stopped working: stuck modifiers, Sticky Keys, ctfmon, input hooks, OEM filter drivers. |
 | [`/volunteer-at-conferences`](volunteer-at-conferences/SKILL.md) | Get into a conference for free by working shifts or winning a travel grant: track volunteer and grant windows, read real deadlines (including Anywhere-on-Earth), pick events by mission fit. |
+
+## Added in v0.15.x
+
+| Skill | What it does |
+|---|---|
+| [`/evaluate-external-tool`](evaluate-external-tool/SKILL.md) | Give a verdict on someone else's tool, repo or product |
+| [`/find-precedent`](find-precedent/SKILL.md) | Search for earlier decisions and verdicts on a topic before proposing anything new |
+| [`/humanize-robot-text`](humanize-robot-text/SKILL.md) | Rewrite machine-sounding text into the text of a busy human |
+| [`/map-hypothesis-arguments`](map-hypothesis-arguments/SKILL.md) | Turn any hypothesis, however fringe, into an argument map instead of a verdict |
+| [`/merge-duplicate-notes`](merge-duplicate-notes/SKILL.md) | Find and merge duplicate or near-duplicate notes (rules, concepts, people, leads) with a deterministic similarity scan and a supersede-never-delete merge policy. |
+| [`/prove-build-works`](prove-build-works/SKILL.md) | Quality gate right after you build or change something |
+| [`/second-opinion`](second-opinion/SKILL.md) | Get an independent second opinion from a different model vendor on a plan, a fork in the road or a finished build, with a reviewer whose job is to break it. |
 
 ## Raw imports, grooming in progress
 
