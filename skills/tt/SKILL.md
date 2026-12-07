@@ -6,7 +6,7 @@ description: >-
   purpose, show a counter or log proving it ran, root-cause any failure and re-run, then a
   verdict with evidence. Only a green verdict earns the word done. Supports an external
   multi-vendor review panel as a mid-step. Triggers: "/tt", "/test", "prove it works", "test
-  what we built".
+  what we built", "comprueba que funciona", "prueba lo que construimos".
 license: MIT
 ---
 

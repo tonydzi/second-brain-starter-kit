@@ -11,6 +11,8 @@ the same way and carries a `Co-authored-by` trailer for its author. Rules: [CONT
 
 ## Unreleased
 
+- **Spanish trigger phrases for the five starter skills.** The starter skills secondop, tt, retro, handoff and precedent can now be triggered by talking naturally in Spanish. Thanks to @gardemia-desing (#54).
+
 ## v0.15.1 - 2026-12-05
 
 - **No more invalid escape warnings in three import engines**, with a test that compiles the sources to keep it that way. Thanks to @iyazici00 (#55), who fixed #50.
