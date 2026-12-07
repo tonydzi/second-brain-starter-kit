@@ -63,7 +63,7 @@ Skills on the shelf: **248**. Cannot judge **5 of 49** cells (every unknown is a
 
 ### What fails
 
-- description not one line or over 400 chars: ask-debt (413 chars), brain-onboard (404 chars), claude-repair (412 chars), display-mode (493 chars), fa (464 chars), find-precedent (459 chars), fix-windows-keyboard (424 chars), humanize-robot-text (437 chars), map-hypothesis-arguments (468 chars), peer-onboard (410 chars), prove-build-works (434 chars), retro (467 chars), secondop (460 chars), session-groups (708 chars), sostav-dm (464 chars), sostav-reply (409 chars), spawn-bridge (402 chars), tt (467 chars), volunteer-at-conferences (405 chars)
+- description not one line or over 400 chars: ask-debt (413 chars), brain-onboard (404 chars), claude-repair (412 chars), display-mode (493 chars), fa (464 chars), find-precedent (459 chars), fix-windows-keyboard (424 chars), humanize-robot-text (437 chars), map-hypothesis-arguments (468 chars), peer-onboard (410 chars), prove-build-works (434 chars), retro (513 chars), secondop (516 chars), session-groups (708 chars), sostav-dm (464 chars), sostav-reply (409 chars), spawn-bridge (402 chars), tt (522 chars), volunteer-at-conferences (405 chars)
 - `borrowed-audience` paths that do not resolve: `docs/leash-8.md`
 - `firefox` paths that do not resolve: `scripts/_test_browser_usage_log.py`, `scripts/firefox_selenium.py`
 - `llm-pact` paths that do not resolve: `docs/agent-protocol.md`

@@ -11,6 +11,8 @@ the same way and carries a `Co-authored-by` trailer for its author. Rules: [CONT
 
 ## Unreleased
 
+- **Spanish trigger phrases for the five starter skills.** The starter skills secondop, tt, retro, handoff and precedent can now be triggered by talking naturally in Spanish. Thanks to @gardemia-desing (#54).
+
 ## v0.15.1 - 2026-12-05
 
 - **No more invalid escape warnings in three import engines**, with a test that compiles the sources to keep it that way. Thanks to @iyazici00 (#55), who fixed #50.
@@ -24,8 +26,6 @@ the same way and carries a `Co-authored-by` trailer for its author. Rules: [CONT
 ## v0.12.0 to v0.15.0 - 2026-11-18 to 2026-11-30
 
 These tags were released with auto-generated notes only; recorded here after the fact, on 2026-12-05. See [the full diff](https://github.com/tonydzi/second-brain-starter-kit/compare/v0.11.3...v0.15.0).
-
-- **Spanish trigger phrases for the five starter skills.** The starter skills secondop, tt, retro, handoff and precedent can now be triggered by talking naturally in Spanish. Thanks to @gardemia-desing (#54).
 
 ## v0.11.3 - 2026-11-14
 
