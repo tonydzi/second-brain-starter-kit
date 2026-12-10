@@ -11,6 +11,8 @@ the same way and carries a `Co-authored-by` trailer for its author. Rules: [CONT
 
 ## Unreleased
 
+- **WhatsApp skills learned from production.** `whatsapp-pair` now names the honest proof of a paired device (server-signed `account` block plus non-empty `signalIdentities`; `creds.json` existing and the `registered` flag both lied to us for two weeks), and says that "another process holds the connection" means a busy rail, not an unpaired phone. `whatsapp-sync` gained four pipeline pitfalls: silent skipped steps, schedule both halves of a split chain, let a script print which groups qualify for the allow-list, loop chats in a script.
+
 - **Spanish trigger phrases for the five starter skills.** The starter skills secondop, tt, retro, handoff and precedent can now be triggered by talking naturally in Spanish. Thanks to @gardemia-desing (#54).
 
 ## v0.15.1 - 2026-12-05

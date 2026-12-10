@@ -113,6 +113,17 @@ python "$USERPROFILE\.claude\scripts\wa_probe.py" --json
    отдельный `keepalive.js` больше не нужен.
 4. «Профиль отвечает, чаты видны» ≠ мост жив: это локальный кэш, он врал нам 26 дней.
    Доказательство живости = свежесть данных + наличие кредов, и только оно.
+5. «Наличие кредов» само по себе тоже врёт (замер 06.10.2026, ложный зелёный 2 недели):
+   `creds.json` пишется уже в момент ЗАПРОСА кода и уже содержит блок `me` с id аккаунта, а поле `registered`
+   бывает `false` у заведомо живого аккаунта. Честная улика привязки = блок `account`
+   (подписи сервера `accountSignature`/`deviceSignature`) плюс непустой `signalIdentities`;
+   у недопривязанного огрызка оба пусты, зато есть `pairingCode`. Ручная сверка:
+   `python -c "import json;d=json.load(open('<auth_dir>/creds.json'));print(bool(d.get('account')),bool(d.get('signalIdentities')),d.get('pairingCode'))"`
+6. «another process holds the WhatsApp connection» / `read-only mode` = рельса ЗАНЯТА чужой
+   живой сессией, а не отвязка. Перепривязка не лечит, чужие PID не убиваем: сначала статус
+   брокера. Растущий список таких процессов = сироты воюют за лок (класс для reaper).
+7. Нет модуля `qrcode` в питоне = страница отдаёт пустоту вместо кода. `--check` должен
+   называть среду (`pip install qrcode pillow`), а не молчать.
 
 Канон: память [[whatsapp-mcp-integration]] (стек, пути, патчи), [[whatsapp-dead-since-july-and-watchdog-lied]]
 (почему сторож молчал), [[hub-connectors]]; CLAUDE.md §2.5 (покажи экран), §5.5 (сторож), §5.8 (тест+док+счётчик).

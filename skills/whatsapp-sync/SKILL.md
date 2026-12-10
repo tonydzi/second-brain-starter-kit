@@ -48,6 +48,12 @@ STEPS:
 8. REINDEX (RAG): rely on the nightly Brain Reindex @04:00, or `python $IMPORTS_ROOT/brain_embed_update.py --wait-gpu 10` if Anton wants it searchable now.
 9. REPORT: chats/msgs pulled, named vs ✎-inferred counts, new/changed open-action-items flagged for Anton, dashboard path. End with a 🧒 In plain words recap (messages TO Anton only).
 
+PIPELINE PITFALLS (paid for in production, 2026-09..11):
+- A skipped step fails SILENTLY: the nightly chain is longer than ingest → notes → CRM link. Keep its full step order written down in one place and end it with an acceptance step that checks chats were not cross-wired.
+- If you split the chain into two scheduled halves (collect often, downstream once a day), schedule BOTH halves in the same change: we once ran two days with the second half unscheduled and nothing complained.
+- A group allow-list is not grown by eye: one group with too few messages (<~20) crashed the group steps with a non-zero exit. Let a script print which groups qualify.
+- A 100-chat loop is mechanics: call the bridge tools from a script, not one LLM turn per chat.
+
 CONSTRAINTS:
 - WINDOWS cp1252: never print Cyrillic to python stdout (crashes) — scripts write UTF-8 files; keep stdout ASCII (counts only). ([[deterministic-script-gotchas]])
 - The bridge has NO history pagination (`list_messages` limit≤100, no offset) — this refreshes only the recent window, NOT all years. Full archive = separate phone-backup path (variant B, not built). State this honestly; don't imply completeness.
