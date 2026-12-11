@@ -1,5 +1,7 @@
 # second-brain-starter-kit
 
+**Only want the memory? Start with [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory):** install it, index your notes folder, connect it to your assistant, and it can look up what you wrote down. This kit is the whole method built around it.
+
 A free kit that gives your AI coding assistant a memory made of your own notes, plus 248 ready-made skills it can use.
 
 **Who it's for:** people who use Claude Code or Codex and are tired of it forgetting last week's decisions.
