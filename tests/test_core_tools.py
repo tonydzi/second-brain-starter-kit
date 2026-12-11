@@ -174,5 +174,66 @@ class LlmsTools(Base):
         self.assertEqual(json.loads(as_json.stdout)["unquoted"], 1)
 
 
+class VaultLanguage(Base):
+    """`init --lang en` writes an English scaffold; the marker then drives check/fix/receipt."""
+
+    def test_english_init_has_no_cyrillic_names(self):
+        root = self.home / "brain"
+        r = self.brain("init", "--lang", "en", "--root", root, "--person", "Dana")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        cyrillic = [p.relative_to(root).as_posix() for p in root.rglob("*")
+                    if any(ord(ch) > 127 for ch in p.name)]
+        self.assertEqual(cyrillic, [], r.stdout)
+        self.assertEqual(self.brain("check", "--root", root).returncode, 0)
+        meta = json.loads((root / ".brain-kit.json").read_text(encoding="utf-8"))
+        self.assertEqual(meta["lang"], "en")
+        self.assertTrue((root / "00-About-me" / "about-me.md").is_file())
+
+    def test_default_init_is_unchanged(self):
+        root = self.home / "brain"
+        r = self.brain("init", "--root", root, "--person", "Dana")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertTrue((root / "00-Про-меня" / "про-меня.md").is_file())
+        self.assertTrue((root / "README-ЧИТАЙ-МЕНЯ.md").is_file())
+        meta = json.loads((root / ".brain-kit.json").read_text(encoding="utf-8"))
+        self.assertEqual(meta["lang"], "ru")
+
+    def test_fix_restores_english_boundary(self):
+        root = self.home / "brain"
+        self.brain("init", "--lang", "en", "--root", root, "--person", "Dana")
+        st = root / ".stignore"
+        st.write_text("// empty\n", encoding="utf-8")
+        self.assertEqual(self.brain("check", "--root", root).returncode, 2)
+        self.brain("fix", "--root", root)
+        self.assertEqual(self.brain("check", "--root", root).returncode, 0, st.read_text(encoding="utf-8"))
+        text = st.read_text(encoding="utf-8")
+        self.assertIn("00-About-me", text)
+        self.assertNotIn("00-Про-меня", text)
+
+    def test_language_flag_on_an_existing_vault_adds_no_second_scaffold(self):
+        root = self.home / "brain"
+        self.brain("init", "--root", root, "--person", "Dana")
+        r = self.brain("init", "--lang", "en", "--root", root, "--person", "Dana")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertFalse((root / "00-About-me").exists())
+        self.assertFalse((root / "README-READ-ME.md").exists())
+        self.assertEqual(sorted(p.name for p in root.iterdir() if p.is_dir()),
+                         sorted(["00-Про-меня", "01-Private", "02-Team", "03-Shared", "_originals"]))
+        meta = json.loads((root / ".brain-kit.json").read_text(encoding="utf-8"))
+        self.assertEqual(meta["lang"], "ru")
+
+    def test_vault_without_a_lang_key_stays_russian(self):
+        root = self.home / "brain"
+        self.brain("init", "--root", root, "--person", "Dana")
+        p = root / ".brain-kit.json"
+        meta = json.loads(p.read_text(encoding="utf-8"))
+        meta.pop("lang", None)
+        p.write_text(json.dumps(meta), encoding="utf-8")
+        self.assertEqual(self.brain("check", "--root", root).returncode, 0)
+        (root / ".stignore").write_text("// empty\n", encoding="utf-8")
+        self.brain("fix", "--root", root)
+        self.assertIn("00-Про-меня", (root / ".stignore").read_text(encoding="utf-8"))
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

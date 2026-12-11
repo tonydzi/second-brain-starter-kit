@@ -12,7 +12,7 @@ This audit distinguishes the current installable product from the lab's internal
 
 Internal dependencies absent from the kit include `recall_tiers.py`, `secret_denylist.py`, `brain_ask_server.py`, `brain_index_manifest.py`, `brain_vec_store.py`, and `brain_emb_backends.py`. Their existence in the lab does not make them delivered dependencies.
 
-The current internal `/brain-onboard` method references `brain_kit.py`, which is not shipped in this kit. The current internal `/recall` also references `recall_tiers.py`, `sessions_fts.py` and `codex_skills_bridge.py`, which are not shipped here. These are reasons to check prerequisites, not instructions to invent replacement services or download an unrelated same-name package.
+The current internal `/brain-onboard` method references `brain_kit.py`, which is shipped in this kit at `skills/brain-onboard/scripts/brain_kit.py`. The current internal `/recall` also references `recall_tiers.py`, `sessions_fts.py` and `codex_skills_bridge.py`, which are not shipped here. These are reasons to check prerequisites, not instructions to invent replacement services or download an unrelated same-name package.
 
 These absence checks refer to the default branch, not every unpublished branch. Existing [PR #8](https://github.com/tonydzi/second-brain-starter-kit/pull/8) proposes 13 missing core scripts, including `brain_kit.py` and a skills bridge. It remains an unmerged proposal; its presence is not evidence that a default installation includes them. [PR #6](https://github.com/tonydzi/second-brain-starter-kit/pull/6) and [PR #4](https://github.com/tonydzi/second-brain-starter-kit/pull/4) contain earlier public onboarding work. Review that work before creating a duplicate export or onboarding implementation.
 
