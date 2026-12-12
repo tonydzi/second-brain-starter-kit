@@ -11,6 +11,8 @@ the same way and carries a `Co-authored-by` trailer for its author. Rules: [CONT
 
 ## Unreleased
 
+
+## v0.15.2 - 2026-12-12
 - **`init --lang en` for an English vault scaffold.** `brain_kit.py init` takes `--lang {ru,en}` (default `ru`) and records the language in `.brain-kit.json`; on an existing vault the recorded language wins, so a second set of folders cannot appear. Thanks to @Beehtrix (#56), who fixed #51.
 
 - **WhatsApp skills learned from production.** `whatsapp-pair` now names the honest proof of a paired device (server-signed `account` block plus non-empty `signalIdentities`; `creds.json` existing and the `registered` flag both lied to us for two weeks), and says that "another process holds the connection" means a busy rail, not an unpaired phone. `whatsapp-sync` gained four pipeline pitfalls: silent skipped steps, schedule both halves of a split chain, let a script print which groups qualify for the allow-list, loop chats in a script.
