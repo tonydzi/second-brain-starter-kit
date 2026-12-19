@@ -11,6 +11,10 @@ the same way and carries a `Co-authored-by` trailer for its author. Rules: [CONT
 
 ## Unreleased
 
+## v0.16.0
+
+- New skill `/article-to-markdown`: fetch a web article by URL and convert it to clean markdown with frontmatter.
+
 
 ## v0.15.2 - 2026-12-12
 - **`init --lang en` for an English vault scaffold.** `brain_kit.py init` takes `--lang {ru,en}` (default `ru`) and records the language in `.brain-kit.json`; on an existing vault the recorded language wins, so a second set of folders cannot appear. Thanks to @Beehtrix (#56), who fixed #51.

@@ -2,7 +2,7 @@
 
 **Only want the memory? Start with [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory):** install it, index your notes folder, connect it to your assistant, and it can look up what you wrote down. This kit is the whole method built around it.
 
-A free kit that gives your AI coding assistant a memory made of your own notes, plus 248 ready-made skills it can use.
+A free kit that gives your AI coding assistant a memory made of your own notes, plus 249 ready-made skills it can use.
 
 **Who it's for:** people who use Claude Code or Codex and are tired of it forgetting last week's decisions.
 **What you get:** an assistant that finds what you decided before, from a notes folder that stays on your computer.
@@ -151,7 +151,7 @@ What these do not prove: that the client really loaded the MCP server, and that 
 
 *Read this in other languages: [Русский](README.ru.md)*
 
-A second brain and persistent memory for **Claude Code and Codex**: 248 skills shipped as a
+A second brain and persistent memory for **Claude Code and Codex**: 249 skills shipped as a
 plugin marketplace, a memory server you can attach with one manifest, a working CRM engine and
 vault templates. It is the system [Palo Alto AI Research Lab](https://github.com/tonydzi) runs
 every day, stripped of personal data and cut down to a portable core: **the method, not the data**.
@@ -284,7 +284,7 @@ Full map of all 234 → [skills/INDEX.md](skills/INDEX.md)
 | `SEED.en.md` / `SEED.md` | The opening message for your FIRST Claude Code session (English / Russian), everything starts here |
 | `BOOTSTRAP-CLAUDE.md` | Instructions for Claude itself: how to install and adapt the kit |
 | `CLAUDE-EXTERNAL.md` | Our working principles (assistant behavior), the base for your own CLAUDE.md |
-| `skills/` | **All 248 skill commands** the system runs on every day, map: [`skills/INDEX.md`](skills/INDEX.md). Personal data in examples is replaced with fictional stand-ins ([how exactly](docs/WHAT-IS-SHARED.md)) |
+| `skills/` | **All 249 skill commands** the system runs on every day, map: [`skills/INDEX.md`](skills/INDEX.md). Personal data in examples is replaced with fictional stand-ins ([how exactly](docs/WHAT-IS-SHARED.md)) |
 | `templates/` | Second-brain note templates (concepts, decisions, weekly/monthly reviews) |
 | `crm-template/` | CRM: markdown "one card = one file" + an [engine](crm-template/ENGINE.md) with warmth scoring and safe outbound, with demo data |
 | `docs/` | How to use CLAUDE.md, onboarding, what is shared |
@@ -345,7 +345,7 @@ Using Gemini CLI instead of Claude? → [docs/INSTALL-GEMINI.md](docs/INSTALL-GE
 ## Roadmap
 
 **Now: [v0.15.2](https://github.com/tonydzi/second-brain-starter-kit/releases/tag/v0.15.2).**
-248 skills, 252 engine scripts under `engines/`, note templates, a CRM engine with warmth
+249 skills, 252 engine scripts under `engines/`, note templates, a CRM engine with warmth
 scoring and safe outbound, `SEED.md` + `BOOTSTRAP-CLAUDE.md` for the first session, and
 `HANDOVER.md` for people who already run their own agent fleet.
 
@@ -439,7 +439,7 @@ Built and battle-tested at **Palo Alto AI Research Lab**, a fleet of Claude Code
 running 24/7 as a second brain and synthetic cofounder. Every skill here survived real
 production use before publication.
 
-- 📦 All 248 skills: https://github.com/tonydzi/second-brain-starter-kit
+- 📦 All 249 skills: https://github.com/tonydzi/second-brain-starter-kit
 - 👤 Author: **Anton Dziatkovskii**: Telegram [@tonydzi](https://t.me/tonydzi) · WhatsApp [+1 341 222 9178](https://wa.me/13412229178) · X [@Tony_Stef_](https://x.com/Tony_Stef_)
 - 🧪 **Engineers: want to test-drive this setup?** Message me, I hand out free starter seeds to engineers who test and report back. Custom skill requests welcome.
 
@@ -455,7 +455,7 @@ One click and an agent reads the repo, pulls out the patterns and helps you appl
 <summary>Copy the prompt (works in any agent: Gemini, Grok, a local model, your own CLI)</summary>
 
 ```text
-Read this repo: https://github.com/tonydzi/second-brain-starter-kit (“second-brain-starter-kit” - Claude Code as a second brain: 248 battle-tested skills, a working CRM engine, vault templates and the handover map. Method, not data. MIT). Work out what problem it actually solves, pull out the reusable patterns and help me apply them to my own setup. Start by asking what I am working on.
+Read this repo: https://github.com/tonydzi/second-brain-starter-kit (“second-brain-starter-kit” - Claude Code as a second brain: 249 battle-tested skills, a working CRM engine, vault templates and the handover map. Method, not data. MIT). Work out what problem it actually solves, pull out the reusable patterns and help me apply them to my own setup. Start by asking what I am working on.
 ```
 
 </details>

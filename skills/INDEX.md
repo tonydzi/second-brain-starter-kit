@@ -1,4 +1,4 @@
-# Skill map: all 248 skills
+# Skill map: all 249 skills
 
 One skill = one `/name` command for Claude Code. This is the full set the lab runs every
 day; personal data in the examples is replaced with plausible fictional stand-ins
@@ -204,6 +204,7 @@ day; personal data in the examples is replaced with plausible fictional stand-in
 | [`/merge-duplicate-notes`](merge-duplicate-notes/SKILL.md) | Find and merge duplicate or near-duplicate notes (rules, concepts, people, leads) with a deterministic similarity scan and a supersede-never-delete merge policy. |
 | [`/prove-build-works`](prove-build-works/SKILL.md) | Quality gate right after you build or change something |
 | [`/second-opinion`](second-opinion/SKILL.md) | Get an independent second opinion from a different model vendor on a plan, a fork in the road or a finished build, with a reviewer whose job is to break it. |
+| [`/article-to-markdown`](article-to-markdown/SKILL.md) | Fetch a web article by URL and convert it to clean markdown with frontmatter for a notes vault, via the defuddle CLI. |
 
 ## Raw imports, grooming in progress
 
