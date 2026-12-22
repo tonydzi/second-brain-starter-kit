@@ -11,6 +11,9 @@ the same way and carries a `Co-authored-by` trailer for its author. Rules: [CONT
 
 ## Unreleased
 
+- **`/prove-build-works` gains Step 5a, the review quorum.** Four independent verdicts from other model families (the author's family neither votes nor writes the final tests, two runs of one family are one opinion), free subscription doors first with one free retry, paid top-up only for the missing verdicts inside a pre-approved per-session cap, no recap before a fresh passing check, and a route exam by other vendors' models whenever a skill description changes.
+- **`/teach-podcast` 1.1.0, December corrections.** The Russian episode is always made and explains from zero; the English episode is short (`--length short`); audio is not kept on disk, only the transcript and its digest; one home account generates everything and there is no silent fallback to spare accounts. The learner line no longer says "not an engineer".
+
 - **The `/goblin` skill no longer depends on a file that was never shipped.** Step 1 of the skill pointed at `style-goblin-influence.md`, which lived only in the owner's notes. A public edition of that palette is now in `templates/` (measured numbers, techniques, stop-list, checklist and the prompt; the corpus texts and the collection scripts stay out). The skill (now 1.1.0) points at it, gives the URL for installs that do not include `templates/` (`npx skills add`, the plugin), falls back to its own cheat sheet when the file is missing, and its numbers are updated from the v2 measurement to v3. Thanks to @telenokpetr, who reported #57.
 - Docs: stale skill counts in both READMEs and `llms.txt` now say 249, and the `second-brain-memory` listing gives the real first download (about 155 MB of software plus about 1.1 GB of model files).
 
