@@ -106,6 +106,15 @@ Until the second pass is shown, the words "all works", "done", "fixed" and the g
 ## Step 5. Foreign review (when something executable changed)
 Send the CODE OF THE FIX, not the original task, plus a list of "what I declared closed", and ask the reviewer to break THESE fixes. Own green acceptance is not evidence. Use reviewers of other model families, in parallel; your own model's subagents are extra eyes but do not count as independent. Findings are hypotheses: verify each against the primary source, report accepted and refuted. Two or more reviewers naming the same defect independently means fix without debate. A reviewer who approves must have run at least one check themselves. Notes-only changes may skip this consciously, with the skip logged. Reviewer unavailable after all doors tried: the verdict caps at partial, never pass.
 
+## Step 5a. Quorum: four other families, free doors first
+Added December 2026, after reviews kept closing on one or two friendly opinions.
+
+- **Four independent verdicts.** The family of the model that wrote the work does not vote and does not write the final tests. Two runs of one family are one opinion. A critical remark counts as an answer. A confirmed defect is fixed and goes back to the SAME family for recheck; replacing a dissenting reviewer with a new one is not allowed.
+- **Order of doors.** (1) Ask every other family you already pay a subscription for. (2) Fewer than four answered: retry the silent ones once, still free. (3) Only then buy the missing verdicts per call, inside a small per-session cap the owner approved in advance, so there is no question per call. Cap exhausted: stop paid calls, report how many verdicts are missing, leave the task open.
+- **For code, the test comes from another family too.** Show it fails on deliberately broken code and passes after the fix (Step 2a).
+- **Summary only after a fresh pass.** A retro or "what we shipped" recap requested without a fresh passing check: say so, run this skill once in the same turn, then summarize. A failed check means the reason and a stop, not a recap.
+- **A changed skill gets a route exam.** The panel judges code; a skill's description is judged by other vendors' models reading the shelf catalog and picking a skill for a sample request. A miss on two or more models means the description is ambiguous and is fixed before "done". A model that stayed silent is "cannot judge", not a pass.
+
 ## Step 6. Root cause, fix, re-run
 Any failure in Steps 1-3 is a defect of THIS task's artifact: dig to the root, fix the class, go back to Step 1 and re-run until clean. Do not patch the symptom. Safety-critical parts (locks, sync, auth, scheduler, idempotency): read the implementation before changing it and add a mini-test.
 - Name a defect class by the SUBJECT of repair, not by channel, exit code or alert text. Test: "if I fix this, does the class close forever?" If tomorrow another subject arrives, it is a queue wearing a defect's name.
