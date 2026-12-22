@@ -119,7 +119,7 @@ Claude Code исполняет от начала до конца, человек
 | инструмент | что делает |
 |---|---|
 | [claude-memory-tidy](https://github.com/tonydzi/claude-memory-tidy) | поддерживает папку памяти агента в чистоте и без дубликатов |
-| [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) | графовая память для агентов на чистом SQLite, без сервера и векторных БД |
+| [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) | графовая память для агентов над вашими заметками, индекс в локальных файлах, без сервера и векторных БД |
 | [verbatim-citation-gate](https://github.com/tonydzi/verbatim-citation-gate) | детерминированный гейт, который отлавливает выдуманные цитаты до отправки |
 | [agent-leash](https://github.com/tonydzi/agent-leash) | поводок по 8 доменам для делегированных полномочий агента |
 | [claude-consensus](https://github.com/tonydzi/claude-consensus) | машины договариваются по схеме propose → counter → accept → commit вместо взаимного дрейфа |

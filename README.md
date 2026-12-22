@@ -268,7 +268,7 @@ If one of these saved you an hour, a star is the thanks we would ask for: it is 
 | tool | what it does |
 |---|---|
 | [claude-memory-tidy](https://github.com/tonydzi/claude-memory-tidy) | keeps an agent memory folder clean and deduplicated |
-| [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) | graph memory for agents on plain SQLite, no server, no vector DB |
+| [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) | graph memory for agents over your markdown notes, local file index, no server, no vector DB |
 | [verbatim-citation-gate](https://github.com/tonydzi/verbatim-citation-gate) | a deterministic gate that catches invented quotes before they ship |
 | [agent-leash](https://github.com/tonydzi/agent-leash) | an 8-domain leash for delegated agent authority |
 | [claude-consensus](https://github.com/tonydzi/claw-consensus) | machines negotiate propose → counter → accept → commit instead of drifting |
