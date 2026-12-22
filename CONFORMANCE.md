@@ -49,20 +49,23 @@ python scripts/conformance_report.py --write
 
 <!-- conformance:start -->
 
-Skills on the shelf: **249**. Cannot judge **5 of 49** cells (every unknown is an exam cell: the static checks always run).
+Skills on the shelf: **250**. Cannot judge **5 of 49** cells (every unknown is an exam cell: the static checks always run).
 
 | Platform | Manifest | Frontmatter name+description | Description one line, ≤400 | Name = folder | Paths resolve | OS branch | Exam (latest run) | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| Claude Code | ok | 249/249 | 230/249 | 249/249 | 240/249 | 13/43 | cannot judge: no exam rail | ❌ |
-| Codex CLI | ok | 249/249 | 230/249 | 249/249 strict | 240/249 | 13/43 | 12/12 routed right (11 skills, run 20261019-204026) | ❌ |
-| Cursor | ok | 249/249 | 230/249 | 249/249 strict | 240/249 | 13/43 | cannot judge: no exam rail | ❌ |
-| Gemini CLI | ok | 249/249 | 230/249 | 249/249 strict | 240/249 | 13/43 | cannot judge: `gemini` blind 12/12 | ❌ |
-| Antigravity | ok | 249/249 | 230/249 | 249/249 strict | 240/249 | 13/43 | cannot judge: no exam rail | ❌ |
-| OpenCode | ok | 249/249 | 230/249 | 249/249 strict | 240/249 | 13/43 | cannot judge: no exam rail | ❌ |
-| Grok | ok | 249/249 | 230/249 | 249/249 strict | 240/249 | 13/43 | 12/12 routed right (11 skills, run 20261019-204026) | ❌ |
+| Claude Code | **3 problem(s)** | 250/250 | 231/250 | 250/250 | 241/250 | 13/43 | cannot judge: no exam rail | ❌ |
+| Codex CLI | **1 problem(s)** | 250/250 | 231/250 | 250/250 strict | 241/250 | 13/43 | 12/12 routed right (11 skills, run 20261019-204026) | ❌ |
+| Cursor | **1 problem(s)** | 250/250 | 231/250 | 250/250 strict | 241/250 | 13/43 | cannot judge: no exam rail | ❌ |
+| Gemini CLI | **1 problem(s)** | 250/250 | 231/250 | 250/250 strict | 241/250 | 13/43 | cannot judge: `gemini` blind 12/12 | ❌ |
+| Antigravity | **1 problem(s)** | 250/250 | 231/250 | 250/250 strict | 241/250 | 13/43 | cannot judge: no exam rail | ❌ |
+| OpenCode | **1 problem(s)** | 250/250 | 231/250 | 250/250 strict | 241/250 | 13/43 | cannot judge: no exam rail | ❌ |
+| Grok | **1 problem(s)** | 250/250 | 231/250 | 250/250 strict | 241/250 | 13/43 | 12/12 routed right (11 skills, run 20261019-204026) | ❌ |
 
 ### What fails
 
+- Claude Code plugin manifest: marketplace.json says 249 skills, shelf has 250
+- Claude Code plugin manifest: plugin.json says 249 skills, shelf has 250
+- Shelf (skills/ and INDEX.md): INDEX.md misses 1: zz-trial-pr
 - description not one line or over 400 chars: ask-debt (413 chars), brain-onboard (404 chars), claude-repair (412 chars), display-mode (493 chars), fa (464 chars), find-precedent (459 chars), fix-windows-keyboard (424 chars), humanize-robot-text (437 chars), map-hypothesis-arguments (468 chars), peer-onboard (410 chars), prove-build-works (434 chars), retro (513 chars), secondop (516 chars), session-groups (708 chars), sostav-dm (464 chars), sostav-reply (409 chars), spawn-bridge (402 chars), tt (522 chars), volunteer-at-conferences (405 chars)
 - `borrowed-audience` paths that do not resolve: `docs/leash-8.md`
 - `firefox` paths that do not resolve: `scripts/_test_browser_usage_log.py`, `scripts/firefox_selenium.py`
