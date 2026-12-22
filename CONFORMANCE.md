@@ -49,17 +49,17 @@ python scripts/conformance_report.py --write
 
 <!-- conformance:start -->
 
-Skills on the shelf: **248**. Cannot judge **5 of 49** cells (every unknown is an exam cell: the static checks always run).
+Skills on the shelf: **249**. Cannot judge **5 of 49** cells (every unknown is an exam cell: the static checks always run).
 
 | Platform | Manifest | Frontmatter name+description | Description one line, ≤400 | Name = folder | Paths resolve | OS branch | Exam (latest run) | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| Claude Code | ok | 248/248 | 229/248 | 248/248 | 239/248 | 13/43 | cannot judge: no exam rail | ❌ |
-| Codex CLI | ok | 248/248 | 229/248 | 248/248 strict | 239/248 | 13/43 | 12/12 routed right (11 skills, run 20261019-204026) | ❌ |
-| Cursor | ok | 248/248 | 229/248 | 248/248 strict | 239/248 | 13/43 | cannot judge: no exam rail | ❌ |
-| Gemini CLI | ok | 248/248 | 229/248 | 248/248 strict | 239/248 | 13/43 | cannot judge: `gemini` blind 12/12 | ❌ |
-| Antigravity | ok | 248/248 | 229/248 | 248/248 strict | 239/248 | 13/43 | cannot judge: no exam rail | ❌ |
-| OpenCode | ok | 248/248 | 229/248 | 248/248 strict | 239/248 | 13/43 | cannot judge: no exam rail | ❌ |
-| Grok | ok | 248/248 | 229/248 | 248/248 strict | 239/248 | 13/43 | 12/12 routed right (11 skills, run 20261019-204026) | ❌ |
+| Claude Code | ok | 249/249 | 230/249 | 249/249 | 240/249 | 13/43 | cannot judge: no exam rail | ❌ |
+| Codex CLI | ok | 249/249 | 230/249 | 249/249 strict | 240/249 | 13/43 | 12/12 routed right (11 skills, run 20261019-204026) | ❌ |
+| Cursor | ok | 249/249 | 230/249 | 249/249 strict | 240/249 | 13/43 | cannot judge: no exam rail | ❌ |
+| Gemini CLI | ok | 249/249 | 230/249 | 249/249 strict | 240/249 | 13/43 | cannot judge: `gemini` blind 12/12 | ❌ |
+| Antigravity | ok | 249/249 | 230/249 | 249/249 strict | 240/249 | 13/43 | cannot judge: no exam rail | ❌ |
+| OpenCode | ok | 249/249 | 230/249 | 249/249 strict | 240/249 | 13/43 | cannot judge: no exam rail | ❌ |
+| Grok | ok | 249/249 | 230/249 | 249/249 strict | 240/249 | 13/43 | 12/12 routed right (11 skills, run 20261019-204026) | ❌ |
 
 ### What fails
 

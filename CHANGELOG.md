@@ -11,6 +11,8 @@ the same way and carries a `Co-authored-by` trailer for its author. Rules: [CONT
 
 ## Unreleased
 
+- Docs: stale skill counts in both READMEs and `llms.txt` now say 249, and the `second-brain-memory` listing gives the real first download (about 155 MB of software plus about 1.1 GB of model files).
+
 ## v0.16.0
 
 - New skill `/article-to-markdown`: fetch a web article by URL and convert it to clean markdown with frontmatter.
