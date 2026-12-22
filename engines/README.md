@@ -4,7 +4,7 @@ The python the skills actually run.
 
 Until now this kit shipped 101 skills and 17 scripts. Skills said things like "run <!-- count-ok: history -->
 `brain_ask.py`" and the file was not in the box — 87 of the 101 pointed at something that
-did not exist here. This directory closes that gap: **246 engines**, every one of them
+did not exist here. This directory closes that gap: **251 engines**, every one of them
 cited by a published skill or document.
 
 ## Two homes, kept separate
@@ -14,7 +14,7 @@ cited by a published skill or document.
 | `engines/scripts/` | `~/.claude/scripts/` | fleet plumbing — the message bus, approvals, guards, review brokers |
 | `engines/imports/` | the vault's `_imports/` folder | knowledge work — importers, the retrieval brain, dashboards, content tools |
 
-They are split because the skills talk about two homes, and a flat pile of 246 files would
+They are split because the skills talk about two homes, and a flat pile of 251 files would
 leave you guessing which is which.
 
 ## These files are samples, not a working install
@@ -44,7 +44,7 @@ Two conventions worth knowing before something confuses you:
 - **Paths to `secrets/*.env` are left in on purpose.** The paths tell you where to put your
   own credentials. No credential values are in this repo, and none should ever be.
 
-All 246 files parse under Python 3.12. That is the only guarantee made — parsing is not
+All 251 files parse under Python 3.12. That is the only guarantee made — parsing is not
 running, and none of them will do anything useful until you point them at your own vault,
 your own accounts and your own keys.
 
@@ -55,8 +55,8 @@ installed, and which skills call it — read straight from the source. For the e
 are most likely to reach for, it also carries the hand-written half: **what breaks, how to
 tell, and how to fix it**, written for someone who did not build the thing.
 
-61 of the 246 have that hand-written half today — every engine cited by more than one
-document. The other 185 say so plainly instead of filling the space with a sentence that
+66 of the 251 have that hand-written half today.
+The other 185 say so plainly instead of filling the space with a sentence that
 sounds like guidance and isn't; for those, read the source before you rely on them.
 
 The most-cited engines, in order, are a reasonable reading path:
