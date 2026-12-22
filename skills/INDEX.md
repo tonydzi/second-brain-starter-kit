@@ -241,7 +241,7 @@ These arrived with the full local set and still carry their original working des
 | [`/geolocate-from-pixels`](geolocate-from-pixels/SKILL.md) | - Geolocate and chronolocate a photo or video from visual evidence alone — plate and phone number formats, road markings, utility poles, bollards, sig… |
 | [`/gh-discussions`](gh-discussions/SKILL.md) | ОТДЕЛЬНАЯ ДВЕРЬ под GitHub Discussions — Q&A-поверхность, где ответ помечается как «Answer», у автора ответа растёт… Триггеры: “/gh-discussions“, “/gh… |
 | [`/github-growth`](github-growth/SKILL.md) | КАК МЫ ДВОЕ (Антон + Макс) продвигаемся на GitHub — рабочий манифест лейнов, не теория. Триггеры: /github-growth, /ghg, «как продвигаться на гитхабе»,… |
-| [`/goblin`](goblin/SKILL.md) | - ГОЛОС РАННИЙ ГОБЛИН — написать текст Антона в измеренной манере раннего [человек] Пучкова (oper.ru 2000-2014): рубленый ритм, абзац в 1-2 предложени… |
+| [`/goblin`](goblin/SKILL.md) | Текст в измеренной манере раннего oper.ru (2000-2014) как влияние на свой голос, не имитация: рубленый ритм, чередование абзацев, короткий зачин… |
 | [`/gonka-fundraise`](gonka-fundraise/SKILL.md) | - Фандрайз по методике Гонки: упаковать НАШ рейз/анонс/заголовок по каталогу приёмов Gonka/Либерманов (журналистское досье, anton голосом 26.08.2026)…… |
 | [`/google-like-a-spy`](google-like-a-spy/SKILL.md) | - Craft advanced search-engine queries and Google dorks to surface hidden files, documents and mentions. Use when building a Google dork, hunting a le… |
 | [`/graph-the-network`](graph-the-network/SKILL.md) | - Build an entity-relationship link-analysis graph of an investigation — nodes, typed edges carrying source and confidence, aliases, and temporal vali… |

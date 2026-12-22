@@ -18,6 +18,7 @@ type: template
 | `concept-note.md` | Атомарная permanent-note по Луманну: одна идея на файл, evergreen | `06-Concepts/` |
 | `project-note.md` | Активный проект с целью, DoD, roadmap | `04-Projects/` |
 | `daily-review.md` | Ежедневный review с биомаркерами + извлечением | `00-Daily/` (создать через Periodic Notes plugin) |
+| `style-goblin-influence.md` | Палитра манеры для скилла `/goblin` (не Templater-шаблон): числа, приёмы, стоп-лист, чек-лист | оставить в `templates/` или скопировать в `08-Templates/` |
 
 ## Принципы шаблонов
 

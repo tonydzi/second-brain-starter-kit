@@ -11,6 +11,7 @@ the same way and carries a `Co-authored-by` trailer for its author. Rules: [CONT
 
 ## Unreleased
 
+- **The `/goblin` skill no longer depends on a file that was never shipped.** Step 1 of the skill pointed at `style-goblin-influence.md`, which lived only in the owner's notes. A public edition of that palette is now in `templates/` (measured numbers, techniques, stop-list, checklist and the prompt; the corpus texts and the collection scripts stay out). The skill (now 1.1.0) points at it, gives the URL for installs that do not include `templates/` (`npx skills add`, the plugin), falls back to its own cheat sheet when the file is missing, and its numbers are updated from the v2 measurement to v3. Thanks to @telenokpetr, who reported #57.
 - Docs: stale skill counts in both READMEs and `llms.txt` now say 249, and the `second-brain-memory` listing gives the real first download (about 155 MB of software plus about 1.1 GB of model files).
 
 ## v0.16.0
