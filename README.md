@@ -2,7 +2,7 @@
 
 **Only want the memory? Start with [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory):** install it, index your notes folder, connect it to your assistant, and it can look up what you wrote down. This kit is the whole method built around it.
 
-A free kit that gives your AI coding assistant a memory made of your own notes, plus 249 ready-made skills it can use.
+A free kit that gives your AI coding assistant a memory made of your own notes, plus 250 ready-made skills it can use.
 
 **Who it's for:** people who use Claude Code or Codex and are tired of it forgetting last week's decisions.
 **What you get:** an assistant that finds what you decided before, from a notes folder that stays on your computer.
@@ -151,7 +151,7 @@ What these do not prove: that the client really loaded the MCP server, and that 
 
 *Read this in other languages: [Русский](README.ru.md)*
 
-A second brain and persistent memory for **Claude Code and Codex**: 249 skills shipped as a
+A second brain and persistent memory for **Claude Code and Codex**: 250 skills shipped as a
 plugin marketplace, a memory server you can attach with one manifest, a working CRM engine and
 vault templates. It is the system [Palo Alto AI Research Lab](https://github.com/tonydzi) runs
 every day, stripped of personal data and cut down to a portable core: **the method, not the data**.
@@ -185,7 +185,7 @@ A single skill is a trick. What makes an agent useful over months is the set of 
 a gate that refuses to say "done" without evidence, a retrospective that files what you learned
 where the next session will actually find it, a registry of decisions you already rejected so
 nobody re-pitches them, a handoff that survives a crash. Those only work together, which is why
-they ship as one kit rather than as 249 separate downloads.
+they ship as one kit rather than as 250 separate downloads.
 
 Install the skills with the Agent Skills installer.
 
@@ -275,7 +275,7 @@ If one of these saved you an hour, a star is the thanks we would ask for: it is 
 | [llm-spend-audit](https://github.com/tonydzi/llm-spend-audit) | where your LLM subscription budget actually goes |
 | [agent-runtime-integrity-bench](https://github.com/tonydzi/agent-runtime-integrity-bench) | replay, idempotency and consensus-integrity scenarios from real incidents |
 
-Full map of all 249 → [skills/INDEX.md](skills/INDEX.md)
+Full map of all 250 → [skills/INDEX.md](skills/INDEX.md)
 
 ## What's inside
 
@@ -284,7 +284,7 @@ Full map of all 249 → [skills/INDEX.md](skills/INDEX.md)
 | `SEED.en.md` / `SEED.md` | The opening message for your FIRST Claude Code session (English / Russian), everything starts here |
 | `BOOTSTRAP-CLAUDE.md` | Instructions for Claude itself: how to install and adapt the kit |
 | `CLAUDE-EXTERNAL.md` | Our working principles (assistant behavior), the base for your own CLAUDE.md |
-| `skills/` | **All 249 skill commands** the system runs on every day, map: [`skills/INDEX.md`](skills/INDEX.md). Personal data in examples is replaced with fictional stand-ins ([how exactly](docs/WHAT-IS-SHARED.md)) |
+| `skills/` | **All 250 skill commands** the system runs on every day, map: [`skills/INDEX.md`](skills/INDEX.md). Personal data in examples is replaced with fictional stand-ins ([how exactly](docs/WHAT-IS-SHARED.md)) |
 | `templates/` | Second-brain note templates (concepts, decisions, weekly/monthly reviews) |
 | `crm-template/` | CRM: markdown "one card = one file" + an [engine](crm-template/ENGINE.md) with warmth scoring and safe outbound, with demo data |
 | `docs/` | How to use CLAUDE.md, onboarding, what is shared |
@@ -345,7 +345,7 @@ Using Gemini CLI instead of Claude? → [docs/INSTALL-GEMINI.md](docs/INSTALL-GE
 ## Roadmap
 
 **Now: [v0.15.2](https://github.com/tonydzi/second-brain-starter-kit/releases/tag/v0.15.2).**
-249 skills, 252 engine scripts under `engines/`, note templates, a CRM engine with warmth
+250 skills, 252 engine scripts under `engines/`, note templates, a CRM engine with warmth
 scoring and safe outbound, `SEED.md` + `BOOTSTRAP-CLAUDE.md` for the first session, and
 `HANDOVER.md` for people who already run their own agent fleet.
 
@@ -439,7 +439,7 @@ Built and battle-tested at **Palo Alto AI Research Lab**, a fleet of Claude Code
 running 24/7 as a second brain and synthetic cofounder. Every skill here survived real
 production use before publication.
 
-- 📦 All 249 skills: https://github.com/tonydzi/second-brain-starter-kit
+- 📦 All 250 skills: https://github.com/tonydzi/second-brain-starter-kit
 - 👤 Author: **Anton Dziatkovskii**: Telegram [@tonydzi](https://t.me/tonydzi) · WhatsApp [+1 341 222 9178](https://wa.me/13412229178) · X [@Tony_Stef_](https://x.com/Tony_Stef_)
 - 🧪 **Engineers: want to test-drive this setup?** Message me, I hand out free starter seeds to engineers who test and report back. Custom skill requests welcome.
 
@@ -449,13 +449,13 @@ production use before publication.
 
 One click and an agent reads the repo, pulls out the patterns and helps you apply them to your own work.
 
-<a href="https://chatgpt.com/codex?prompt=Read%20this%20repo%3A%20https%3A%2F%2Fgithub.com%2Ftonydzi%2Fsecond-brain-starter-kit%20%28%E2%80%9Csecond-brain-starter-kit%E2%80%9D%20-%20Claude%20Code%20as%20a%20second%20brain%3A%20249%20battle-tested%20skills%2C%20a%20working%20CRM%20engine%2C%20vault%20templates%20and%20the%20handover%20map.%20Method%2C%20not%20data.%20MIT%29.%20Work%20out%20what%20problem%20it%20actually%20solves%2C%20pull%20out%20the%20reusable%20patterns%20and%20help%20me%20apply%20them%20to%20my%20own%20setup.%20Start%20by%20asking%20what%20I%20am%20working%20on."><img alt="Codex - open" src="https://img.shields.io/badge/Codex-open-000000?style=for-the-badge&logo=openai&logoColor=white"></a> <a href="https://chatgpt.com/?q=Read%20this%20repo%3A%20https%3A%2F%2Fgithub.com%2Ftonydzi%2Fsecond-brain-starter-kit%20%28%E2%80%9Csecond-brain-starter-kit%E2%80%9D%20-%20Claude%20Code%20as%20a%20second%20brain%3A%20249%20battle-tested%20skills%2C%20a%20working%20CRM%20engine%2C%20vault%20templates%20and%20the%20handover%20map.%20Method%2C%20not%20data.%20MIT%29.%20Work%20out%20what%20problem%20it%20actually%20solves%2C%20pull%20out%20the%20reusable%20patterns%20and%20help%20me%20apply%20them%20to%20my%20own%20setup.%20Start%20by%20asking%20what%20I%20am%20working%20on."><img alt="ChatGPT - open" src="https://img.shields.io/badge/ChatGPT-open-10a37f?style=for-the-badge&logo=openai&logoColor=white"></a> <a href="https://claude.ai/new?q=Read%20this%20repo%3A%20https%3A%2F%2Fgithub.com%2Ftonydzi%2Fsecond-brain-starter-kit%20%28%E2%80%9Csecond-brain-starter-kit%E2%80%9D%20-%20Claude%20Code%20as%20a%20second%20brain%3A%20249%20battle-tested%20skills%2C%20a%20working%20CRM%20engine%2C%20vault%20templates%20and%20the%20handover%20map.%20Method%2C%20not%20data.%20MIT%29.%20Work%20out%20what%20problem%20it%20actually%20solves%2C%20pull%20out%20the%20reusable%20patterns%20and%20help%20me%20apply%20them%20to%20my%20own%20setup.%20Start%20by%20asking%20what%20I%20am%20working%20on."><img alt="Claude - open" src="https://img.shields.io/badge/Claude-open-d97757?style=for-the-badge&logo=anthropic&logoColor=white"></a>
+<a href="https://chatgpt.com/codex?prompt=Read%20this%20repo%3A%20https%3A%2F%2Fgithub.com%2Ftonydzi%2Fsecond-brain-starter-kit%20%28%E2%80%9Csecond-brain-starter-kit%E2%80%9D%20-%20Claude%20Code%20as%20a%20second%20brain%3A%20250%20battle-tested%20skills%2C%20a%20working%20CRM%20engine%2C%20vault%20templates%20and%20the%20handover%20map.%20Method%2C%20not%20data.%20MIT%29.%20Work%20out%20what%20problem%20it%20actually%20solves%2C%20pull%20out%20the%20reusable%20patterns%20and%20help%20me%20apply%20them%20to%20my%20own%20setup.%20Start%20by%20asking%20what%20I%20am%20working%20on."><img alt="Codex - open" src="https://img.shields.io/badge/Codex-open-000000?style=for-the-badge&logo=openai&logoColor=white"></a> <a href="https://chatgpt.com/?q=Read%20this%20repo%3A%20https%3A%2F%2Fgithub.com%2Ftonydzi%2Fsecond-brain-starter-kit%20%28%E2%80%9Csecond-brain-starter-kit%E2%80%9D%20-%20Claude%20Code%20as%20a%20second%20brain%3A%20250%20battle-tested%20skills%2C%20a%20working%20CRM%20engine%2C%20vault%20templates%20and%20the%20handover%20map.%20Method%2C%20not%20data.%20MIT%29.%20Work%20out%20what%20problem%20it%20actually%20solves%2C%20pull%20out%20the%20reusable%20patterns%20and%20help%20me%20apply%20them%20to%20my%20own%20setup.%20Start%20by%20asking%20what%20I%20am%20working%20on."><img alt="ChatGPT - open" src="https://img.shields.io/badge/ChatGPT-open-10a37f?style=for-the-badge&logo=openai&logoColor=white"></a> <a href="https://claude.ai/new?q=Read%20this%20repo%3A%20https%3A%2F%2Fgithub.com%2Ftonydzi%2Fsecond-brain-starter-kit%20%28%E2%80%9Csecond-brain-starter-kit%E2%80%9D%20-%20Claude%20Code%20as%20a%20second%20brain%3A%20250%20battle-tested%20skills%2C%20a%20working%20CRM%20engine%2C%20vault%20templates%20and%20the%20handover%20map.%20Method%2C%20not%20data.%20MIT%29.%20Work%20out%20what%20problem%20it%20actually%20solves%2C%20pull%20out%20the%20reusable%20patterns%20and%20help%20me%20apply%20them%20to%20my%20own%20setup.%20Start%20by%20asking%20what%20I%20am%20working%20on."><img alt="Claude - open" src="https://img.shields.io/badge/Claude-open-d97757?style=for-the-badge&logo=anthropic&logoColor=white"></a>
 
 <details>
 <summary>Copy the prompt (works in any agent: Gemini, Grok, a local model, your own CLI)</summary>
 
 ```text
-Read this repo: https://github.com/tonydzi/second-brain-starter-kit (“second-brain-starter-kit” - Claude Code as a second brain: 249 battle-tested skills, a working CRM engine, vault templates and the handover map. Method, not data. MIT). Work out what problem it actually solves, pull out the reusable patterns and help me apply them to my own setup. Start by asking what I am working on.
+Read this repo: https://github.com/tonydzi/second-brain-starter-kit (“second-brain-starter-kit” - Claude Code as a second brain: 250 battle-tested skills, a working CRM engine, vault templates and the handover map. Method, not data. MIT). Work out what problem it actually solves, pull out the reusable patterns and help me apply them to my own setup. Start by asking what I am working on.
 ```
 
 </details>
