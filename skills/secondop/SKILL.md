@@ -1,11 +1,10 @@
 ---
 name: secondop
 description: >-
-  Get a second opinion from an external LLM at three checkpoints: T1 is the plan valid, T2 which
-  path at a fork, T3 finish plus a QA breaker that tries to break the result. One structured
-  move per exchange (PROPOSE, COUNTER, VERIFY, ACCEPT, BLOCK) with memory across turns, and
-  every exchange mirrored into a human-visible channel. Supports a multi-vendor panel instead of
-  a single reviewer. Triggers: "/secondop", "get a second opinion", "run the review panel", "pide una segunda opinión", "dame una segunda opinión".
+  External LLM second opinion at three checkpoints: T1 plan, T2 fork, T3 finish + QA breaker. One
+  structured move per exchange, with memory, mirrored visibly; multi-vendor panel supported.
+  Triggers: "/secondop", "get a second opinion", "run the review panel", "pide una segunda opinión",
+  "dame una segunda opinión".
 license: MIT
 ---
 
