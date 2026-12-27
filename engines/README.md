@@ -14,7 +14,7 @@ cited by a published skill or document.
 | `engines/scripts/` | `~/.claude/scripts/` | fleet plumbing — the message bus, approvals, guards, review brokers |
 | `engines/imports/` | the vault's `_imports/` folder | knowledge work — importers, the retrieval brain, dashboards, content tools |
 
-They are split because the skills talk about two homes, and a flat pile of 251 files would
+They are split because the skills talk about two homes, and a flat pile of 251 files <!-- count-ok: history --> would
 leave you guessing which is which.
 
 ## These files are samples, not a working install
