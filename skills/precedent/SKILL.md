@@ -1,10 +1,10 @@
 ---
 name: precedent
 description: >-
-  Check whether something was already decided before proposing it: searches the decisions
-  journal, the declined registry and the rules codex plus semantic search, and returns what was
-  decided, why, what was rejected, and under what condition to revisit. Triggers: "/precedent
-  <topic>", "did we already decide this", "¿ya decidimos esto?", "busca el precedente".
+  Check if it was already decided before proposing it: search decisions journal, declined registry,
+  rules codex and semantic search; return the decision, why, rejections and revisit condition.
+  Triggers: "/precedent <topic>", "did we already decide this", "¿ya decidimos esto?", "busca el
+  precedente".
 license: MIT
 ---
 

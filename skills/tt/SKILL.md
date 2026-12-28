@@ -1,12 +1,10 @@
 ---
 name: tt
 description: >-
-  Quality gate immediately after building: prove that what was just built actually works, while
-  the context is still hot. Six steps: scope what changed, run live on real data, break it on
-  purpose, show a counter or log proving it ran, root-cause any failure and re-run, then a
-  verdict with evidence. Only a green verdict earns the word done. Supports an external
-  multi-vendor review panel as a mid-step. Triggers: "/tt", "/test", "prove it works", "test
-  what we built", "comprueba que funciona", "prueba lo que construimos".
+  Quality gate after building, context still hot: prove it works. Scope, run live, break on purpose,
+  show proof, root-cause/re-run failures, evidence verdict. Only green is done; panel optional.
+  Triggers: "/tt", "/test", "prove it works", "test what we built", "comprueba que funciona",
+  "prueba lo que construimos".
 license: MIT
 ---
 

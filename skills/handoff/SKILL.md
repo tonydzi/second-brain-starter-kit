@@ -1,11 +1,10 @@
 ---
 name: handoff
 description: >-
-  Write a self-contained handoff document so another session, person or machine continues the
-  work without this session's context: decisions and why, what is done and tested, exact paths
-  and values, open blockers, boundaries, and an explicit continue-from-here step. Lands in a
-  synced folder with a short seed prompt. Triggers: "/handoff", "prepare a handoff", "hand this
-  off", "prepara un traspaso".
+  Write a self-contained handoff so another session, person or machine continues cold: decisions and
+  why, done/tested work, exact paths/values, blockers, boundaries, continue-from-here step; synced
+  folder + seed prompt. Triggers: "/handoff", "prepare a handoff", "hand this off", "prepara un
+  traspaso".
 license: MIT
 ---
 
