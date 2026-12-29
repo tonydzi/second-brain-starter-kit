@@ -1,4 +1,4 @@
-# Skill map: all 249 skills
+# Skill map: all 251 skills
 
 One skill = one `/name` command for Claude Code. This is the full set the lab runs every
 day; personal data in the examples is replaced with plausible fictional stand-ins
@@ -205,6 +205,8 @@ day; personal data in the examples is replaced with plausible fictional stand-in
 | [`/prove-build-works`](prove-build-works/SKILL.md) | Quality gate right after you build or change something |
 | [`/second-opinion`](second-opinion/SKILL.md) | Get an independent second opinion from a different model vendor on a plan, a fork in the road or a finished build, with a reviewer whose job is to break it. |
 | [`/article-to-markdown`](article-to-markdown/SKILL.md) | Fetch a web article by URL and convert it to clean markdown with frontmatter for a notes vault, via the defuddle CLI. |
+| [`/adversarial-verify`](adversarial-verify/SKILL.md) | Adversarial check of a claimed bug or vulnerability by two fresh verifiers from different model vendors: a finding survives only if neither can refute it. |
+| [`/obsidian-vault-notes`](obsidian-vault-notes/SKILL.md) | Write Obsidian notes, Bases and Canvas files in valid Obsidian syntax with consistent vault conventions and no orphan notes. |
 
 ## Raw imports, grooming in progress
 
