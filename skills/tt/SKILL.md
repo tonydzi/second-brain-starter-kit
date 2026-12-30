@@ -4,8 +4,8 @@ description: >-
   Quality gate after building, context still hot: prove it works. Scope, run live, break on purpose,
   show proof, root-cause/re-run failures, evidence verdict. Only green is done; panel optional.
   Triggers: "/tt", "/test", "prove it works", "test what we built", "comprueba que funciona",
-  "prueba lo que construimos", "confere se funciona",
-  "testa o que a gente fez".
+  "prueba lo que construimos", "verifica se funciona",
+  "testa o que fizemos".
 license: MIT
 ---
 

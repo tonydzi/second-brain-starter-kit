@@ -4,7 +4,7 @@ description: >-
   Write a self-contained handoff so another session, person or machine continues cold: decisions and
   why, done/tested work, exact paths/values, blockers, boundaries, continue-from-here step; synced
   folder + seed prompt. Triggers: "/handoff", "prepare a handoff", "hand this off", "prepara un
-  traspaso", "prepara a passagem para outra sessão", "passa isso para outra sessão".
+  traspaso", "prepara a passagem para outra sessão", "passa isto para outra sessão".
 license: MIT
 ---
 
