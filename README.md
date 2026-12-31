@@ -226,6 +226,7 @@ Claude Code session can execute end to end, the human says one sentence, the age
 
 - **macOS** → [ONBOARDING-MAC.md](ONBOARDING-MAC.md)
 - **Windows** → [ONBOARDING-WINDOWS.md](ONBOARDING-WINDOWS.md)
+- **Linux** → [ONBOARDING-LINUX.md](ONBOARDING-LINUX.md)
 - joining an existing fleet as a trusted **family node** (sync, shared memory, message bus) →
   [ONBOARDING-FAMILY.md](ONBOARDING-FAMILY.md), method only; fleet coordinates travel over the
   encrypted sync channel after the owner approves the device, never through this repo.

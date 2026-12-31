@@ -20,8 +20,9 @@ A platform owner is that someone. This page says who they are, what the job is, 
 | Mistral Vibe | unclaimed | `docs/INSTALL-MISTRAL.md` (first owner writes it) | `~/.agents/skills` |
 | Windows | unclaimed | [`ONBOARDING-WINDOWS.md`](ONBOARDING-WINDOWS.md) | n/a (operating system) |
 | macOS on Intel | unclaimed | [`ONBOARDING-MAC.md`](ONBOARDING-MAC.md) | n/a (operating system) |
+| Linux | unclaimed | [`ONBOARDING-LINUX.md`](ONBOARDING-LINUX.md) | n/a (operating system) |
 
-Open: 9 of 10. The "how the shelf is found" column is what we saw on our own machines; an owner who
+Open: 10 of 11. The "how the shelf is found" column is what we saw on our own machines; an owner who
 finds a different path on theirs should correct it, that is part of the job.
 
 ## What an owner does
