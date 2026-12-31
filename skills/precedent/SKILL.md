@@ -4,7 +4,7 @@ description: >-
   Check if it was already decided before proposing it: search decisions journal, declined registry,
   rules codex and semantic search; return the decision, why, rejections and revisit condition.
   Triggers: "/precedent <topic>", "did we already decide this", "¿ya decidimos esto?", "busca el
-  precedente".
+  precedente", "já decidimos isto?", "procura o precedente".
 license: MIT
 ---
 

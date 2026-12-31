@@ -4,7 +4,8 @@ description: >-
   Close a session: inventory what was built (git log, touched files), summarize the arc, classify
   artifacts keep/one-off/promote, route durable ones to memory/canon/skill, save the retro note,
   hand back a /compact block. Triggers: "/retro", "/rr", "wrap up the session", "cerremos la
-  sesión", "haz la retrospectiva".
+  sesión", "haz la retrospectiva", "vamos fechar a sessão",
+  "faz a retrospectiva".
 license: MIT
 ---
 

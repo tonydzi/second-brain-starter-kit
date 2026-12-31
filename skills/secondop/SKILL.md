@@ -4,7 +4,8 @@ description: >-
   External LLM second opinion at three checkpoints: T1 plan, T2 fork, T3 finish + QA breaker. One
   structured move per exchange, with memory, mirrored visibly; multi-vendor panel supported.
   Triggers: "/secondop", "get a second opinion", "run the review panel", "pide una segunda opinión",
-  "dame una segunda opinión".
+  "dame una segunda opinión", "pede uma segunda opinião",
+  "dá-me uma segunda opinião".
 license: MIT
 ---
 
