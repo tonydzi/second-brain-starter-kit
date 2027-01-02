@@ -9,7 +9,7 @@ change ships as a release and the journal is written in the same commit as the r
 GitHub handle, in the entry of the release that ships it. An idea taken from a closed PR is credited
 the same way and carries a `Co-authored-by` trailer for its author. Rules: [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Unreleased
+## v0.18.1 - 2027-01-02
 
 - **Linux onboarding runbook.** `ONBOARDING-LINUX.md` walks an agent through a Linux machine step by step, with a check after every step. Thanks @gardemia-desing (#64, for #13).
 - **Portuguese trigger phrases for five starter skills.** European Portuguese phrases for secondop, tt, retro, handoff and precedent, same pattern as the Spanish ones. Thanks @gardemia-desing (#63, for #12).
